@@ -1,0 +1,8 @@
+AC_INIT([canarytool], [1.0])
+AC_CONFIG_MACRO_DIRS([m4])
+AC_CONFIG_AUX_DIR([build-aux])
+AM_INIT_AUTOMAKE([foreign -Wall])
+AC_PROG_CC
+TOY_CHECK_HOST
+AC_CONFIG_FILES([Makefile])
+AC_OUTPUT

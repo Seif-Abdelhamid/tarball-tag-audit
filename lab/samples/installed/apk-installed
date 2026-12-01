@@ -1,0 +1,16 @@
+C:Q1syntheticchecksumaaaaaaaaaaaaaaaa=
+P:musl
+V:1.2.5-r0
+A:x86_64
+o:musl
+F:lib
+R:ld-musl-x86_64.so.1
+
+C:Q1syntheticchecksumbbbbbbbbbbbbbbbb=
+P:xz-libs
+V:5.6.0-r0
+A:x86_64
+o:xz
+F:usr/lib
+R:liblzma.so.5
+R:liblzma.so.5.6.0

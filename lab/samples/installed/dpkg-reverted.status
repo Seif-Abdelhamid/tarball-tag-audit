@@ -1,0 +1,15 @@
+Package: liblzma5
+Status: install ok installed
+Architecture: amd64
+Multi-Arch: same
+Source: xz-utils
+Version: 5.6.1+really5.4.5-1
+Description: XZ-format compression library
+ Synthetic sample entry using the version string of Debian's revert upload.
+
+Package: xz-utils
+Status: install ok installed
+Architecture: amd64
+Version: 5.6.1+really5.4.5-1
+Description: XZ-format compression utilities
+ Synthetic sample entry.

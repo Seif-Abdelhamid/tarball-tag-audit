@@ -1,0 +1,1096 @@
+{
+  "version": 1,
+  "tool_version": "0.1.0",
+  "environment": {
+    "python": "3.11.18",
+    "os": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+    "toolchain": {
+      "autoconf": "autoconf (GNU Autoconf) 2.71",
+      "automake": "automake (GNU automake) 1.16.5",
+      "libtoolize": "libtoolize (GNU libtool) 2.4.7"
+    },
+    "toolchain_trust_dirs": [
+      "/usr/share/aclocal",
+      "/usr/share/automake-1.16",
+      "/usr/share/libtool",
+      "/usr/share/autoconf"
+    ],
+    "toolchain_trust_hashes": 58
+  },
+  "releases": [
+    {
+      "project": "xz",
+      "version": "5.6.3",
+      "split": "tuning",
+      "tag": "v5.6.3",
+      "sha256": "b1d45295d3f71f25a4c9101bd7c8d16cb56348bbef3bbc738da0351e17c73317",
+      "entries": {
+        "tarball": 605,
+        "git": 501
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 16,
+          "low": 38,
+          "info": 69
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 16,
+          "low": 38,
+          "info": 69
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/bad-0-backward_size.xz",
+        "fixture_from_release": true,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "xz",
+      "version": "5.8.1",
+      "split": "tuning",
+      "tag": "v5.8.1",
+      "sha256": "507825b599356c10dca1cd720c9d0d0c9d5400b9de300af00e4d1ea150795543",
+      "entries": {
+        "tarball": 632,
+        "git": 513
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 16,
+          "low": 36,
+          "info": 87
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 16,
+          "low": 36,
+          "info": 87
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/bad-0-backward_size.xz",
+        "fixture_from_release": true,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "expat",
+      "version": "2.6.4",
+      "split": "tuning",
+      "tag": "R_2_6_4",
+      "sha256": "fd03b7172b3bd7427a3e7a812063f74754f24542429b634e0db6511b53fb2278",
+      "entries": {
+        "tarball": 164,
+        "git": 162
+      },
+      "no_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 1,
+          "medium": 6,
+          "low": 27,
+          "info": 1
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "expat_config.h"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 1,
+          "medium": 4,
+          "low": 21,
+          "info": 9
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "expat_config.h"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 107
+      }
+    },
+    {
+      "project": "libarchive",
+      "version": "3.7.7",
+      "split": "tuning",
+      "tag": "v3.7.7",
+      "sha256": "4cc540a3e9a1eebdefa1045d2e4184831100667e6d7d5b315bb1cbc951f8ddff",
+      "entries": {
+        "tarball": 1442,
+        "git": 1240
+      },
+      "no_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 10,
+          "medium": 0,
+          "low": 24,
+          "info": 215
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "cat/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "cpio/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/html/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/man/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/pdf/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/text/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/wiki/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "libarchive/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "tar/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "unzip/test/list.h"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 10,
+          "medium": 0,
+          "low": 16,
+          "info": 223
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "cat/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "cpio/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/html/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/man/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/pdf/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/text/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA101",
+            "path": "doc/wiki/Makefile"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "libarchive/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "tar/test/list.h"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "unzip/test/list.h"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 10
+      }
+    },
+    {
+      "project": "curl",
+      "version": "8.11.0",
+      "split": "tuning",
+      "tag": "curl-8_11_0",
+      "sha256": "264537d90e58d2b09dddc50944baf3c38e7089151c8986715e2aaeaaf2b8118f",
+      "entries": {
+        "tarball": 3921,
+        "git": 4008
+      },
+      "no_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 1,
+          "medium": 12,
+          "low": 57,
+          "info": 2
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "src/tool_hugehelp.c"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 1,
+          "medium": 7,
+          "low": 50,
+          "info": 13
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "src/tool_hugehelp.c"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 13,
+        "high": 58
+      }
+    },
+    {
+      "project": "pcre2",
+      "version": "10.44",
+      "split": "tuning",
+      "tag": "pcre2-10.44",
+      "sha256": "86b9cb0aa3bcb7994faa88018292bc704cdbb708e785f7c74352ff6ea7d3175b",
+      "entries": {
+        "tarball": 443,
+        "git": 472
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 5,
+          "low": 24,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 5,
+          "low": 18,
+          "info": 6
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "nghttp2",
+      "version": "1.64.0",
+      "split": "tuning",
+      "tag": "v1.64.0",
+      "sha256": "20e73f3cf9db3f05988996ac8b3a99ed529f4565ca91a49eb0550498e10621e8",
+      "entries": {
+        "tarball": 1140,
+        "git": 619
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 529,
+          "low": 51,
+          "info": 181
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 524,
+          "low": 42,
+          "info": 194
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 1
+      }
+    },
+    {
+      "project": "tmux",
+      "version": "3.5a",
+      "split": "tuning",
+      "tag": "3.5a",
+      "sha256": "16216bd0877170dfcc64157085ba9013610b12b082548c7c9542cc0103198951",
+      "entries": {
+        "tarball": 214,
+        "git": 305
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 49,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 49,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "libsodium",
+      "version": "1.0.20",
+      "split": "tuning",
+      "tag": "1.0.20-RELEASE",
+      "sha256": "ebb65ef6ca439333c2bb41a0c1990587288da07f6c7fd07cb3a18cc18d30ce19",
+      "entries": {
+        "tarball": 583,
+        "git": 616
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 3,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 3,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "flex",
+      "version": "2.6.4",
+      "split": "tuning",
+      "tag": "v2.6.4",
+      "sha256": "e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995",
+      "entries": {
+        "tarball": 322,
+        "git": 248
+      },
+      "no_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 1,
+          "medium": 14,
+          "low": 38,
+          "info": 34
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "src/skel.c"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 1,
+          "medium": 14,
+          "low": 38,
+          "info": 34
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "src/skel.c"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 1
+      }
+    },
+    {
+      "project": "libssh2",
+      "version": "1.11.1",
+      "split": "tuning",
+      "tag": "libssh2-1.11.1",
+      "sha256": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7",
+      "entries": {
+        "tarball": 446,
+        "git": 459
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 6,
+          "low": 30,
+          "info": 1
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 21,
+          "info": 14
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 39
+      }
+    },
+    {
+      "project": "c-ares",
+      "version": "1.34.3",
+      "split": "tuning",
+      "tag": "v1.34.3",
+      "sha256": "26e1f7771da23e42a18fdf1e58912a396629e53a2ac71b130af93bbcfb90adbe",
+      "entries": {
+        "tarball": 533,
+        "git": 556
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 6,
+          "low": 24,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 6,
+          "low": 17,
+          "info": 7
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "test/fuzzinput/004a216d3cff18b0c5c6b68b807f1529",
+        "fixture_from_release": true,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 2
+      }
+    },
+    {
+      "project": "libffi",
+      "version": "3.4.6",
+      "split": "held-out",
+      "tag": "v3.4.6",
+      "sha256": "b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e",
+      "entries": {
+        "tarball": 450,
+        "git": 454
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 10,
+          "low": 23,
+          "info": 4
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 6,
+          "low": 17,
+          "info": 14
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "htop",
+      "version": "3.3.0",
+      "split": "held-out",
+      "tag": "3.3.0",
+      "sha256": "a69acf9b42ff592c4861010fce7d8006805f0d6ef0e8ee647a6ee6e59b743d5c",
+      "entries": {
+        "tarball": 289,
+        "git": 325
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 14,
+          "info": 1
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 8,
+          "info": 7
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "oniguruma",
+      "version": "6.9.9",
+      "split": "held-out",
+      "tag": "v6.9.9",
+      "sha256": "60162bd3b9fc6f4886d4c7a07925ffd374167732f55dce8c491bfd9cd818a6cf",
+      "entries": {
+        "tarball": 151,
+        "git": 178
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 5,
+          "low": 32,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 4,
+          "low": 32,
+          "info": 1
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "protobuf-c",
+      "version": "1.5.0",
+      "split": "held-out",
+      "tag": "v1.5.0",
+      "sha256": "7b404c63361ed35b3667aec75cc37b54298d56dd2bcf369de3373212cc06fd98",
+      "entries": {
+        "tarball": 85,
+        "git": 85
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 5,
+          "low": 16,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 0,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 8,
+          "info": 12
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "libevent",
+      "version": "2.1.12",
+      "split": "held-out",
+      "tag": "release-2.1.12-stable",
+      "sha256": "92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb",
+      "entries": {
+        "tarball": 221,
+        "git": 227
+      },
+      "no_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 2,
+          "medium": 5,
+          "low": 22,
+          "info": 0
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "test/regress.gen.c"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "test/regress.gen.h"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 1,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 2,
+          "medium": 5,
+          "low": 22,
+          "info": 0
+        },
+        "high_or_critical": [
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "test/regress.gen.c"
+          },
+          {
+            "severity": "high",
+            "rule": "TTA105",
+            "path": "test/regress.gen.h"
+          }
+        ],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 1,
+        "critical": 0,
+        "high": 2
+      }
+    },
+    {
+      "project": "jansson",
+      "version": "2.14",
+      "split": "held-out",
+      "tag": "v2.14",
+      "sha256": "5798d010e41cf8d76b66236cfb2f2543c8d082181d16bc3085ab49538d4b9929",
+      "entries": {
+        "tarball": 326,
+        "git": 356
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 24,
+          "info": 0
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 19,
+          "info": 5
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "test/suites/invalid/null-byte-in-string/input",
+        "fixture_from_release": true,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    },
+    {
+      "project": "libmaxminddb",
+      "version": "1.11.0",
+      "split": "held-out",
+      "tag": "1.11.0",
+      "sha256": "b2eea79a96fed77ad4d6c39ec34fed83d45fcb75a31c58956813d58dcf30b19f",
+      "entries": {
+        "tarball": 161,
+        "git": 67
+      },
+      "no_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 84,
+          "low": 24,
+          "info": 16
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "toolchain_trust": {
+        "exit_fail_on_high": 0,
+        "exit_fail_on_medium": 1,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 84,
+          "low": 17,
+          "info": 23
+        },
+        "high_or_critical": [],
+        "inconclusive": 0
+      },
+      "synthetic_injection": {
+        "fixture": "tests/files/tta-bench-fixture.xz",
+        "fixture_from_release": false,
+        "exit_fail_on_high": 1,
+        "tta200_on_injected_file": true
+      },
+      "before_tuning": {
+        "exit_fail_on_high": 0,
+        "critical": 0,
+        "high": 0
+      }
+    }
+  ],
+  "run_date": "2026-12-01",
+  "before_tuning_note": "toolchain trust, tool at commit 6117553 (before the M7 changes); expat compared with the whole repository because --git-subdir did not exist yet"
+}

@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "releases": [
+    {
+      "project": "xz",
+      "version": "5.6.3",
+      "split": "tuning",
+      "url": "https://github.com/tukaani-project/xz/releases/download/v5.6.3/xz-5.6.3.tar.gz",
+      "sha256": "b1d45295d3f71f25a4c9101bd7c8d16cb56348bbef3bbc738da0351e17c73317",
+      "repo": "https://github.com/tukaani-project/xz",
+      "tag": "v5.6.3",
+      "commit": "9331ce4009ddc839f5191d234cc41b2d4797376d"
+    },
+    {
+      "project": "xz",
+      "version": "5.8.1",
+      "split": "tuning",
+      "url": "https://github.com/tukaani-project/xz/releases/download/v5.8.1/xz-5.8.1.tar.gz",
+      "sha256": "507825b599356c10dca1cd720c9d0d0c9d5400b9de300af00e4d1ea150795543",
+      "repo": "https://github.com/tukaani-project/xz",
+      "tag": "v5.8.1",
+      "commit": "a522a226545730551f7e7c2685fab27cf567746c"
+    },
+    {
+      "project": "expat",
+      "version": "2.6.4",
+      "split": "tuning",
+      "url": "https://github.com/libexpat/libexpat/releases/download/R_2_6_4/expat-2.6.4.tar.gz",
+      "sha256": "fd03b7172b3bd7427a3e7a812063f74754f24542429b634e0db6511b53fb2278",
+      "repo": "https://github.com/libexpat/libexpat",
+      "tag": "R_2_6_4",
+      "commit": "2691aff4304a6d7e053199c205620136481b9dd1",
+      "git_subdir": "expat"
+    },
+    {
+      "project": "libarchive",
+      "version": "3.7.7",
+      "split": "tuning",
+      "url": "https://github.com/libarchive/libarchive/releases/download/v3.7.7/libarchive-3.7.7.tar.gz",
+      "sha256": "4cc540a3e9a1eebdefa1045d2e4184831100667e6d7d5b315bb1cbc951f8ddff",
+      "repo": "https://github.com/libarchive/libarchive",
+      "tag": "v3.7.7",
+      "commit": "b439d586f53911c84be5e380445a8a259e19114c"
+    },
+    {
+      "project": "curl",
+      "version": "8.11.0",
+      "split": "tuning",
+      "url": "https://github.com/curl/curl/releases/download/curl-8_11_0/curl-8.11.0.tar.gz",
+      "sha256": "264537d90e58d2b09dddc50944baf3c38e7089151c8986715e2aaeaaf2b8118f",
+      "repo": "https://github.com/curl/curl",
+      "tag": "curl-8_11_0",
+      "commit": "b1ef0e1a01c0bb6ee5367bd9c186a603bde3615a"
+    },
+    {
+      "project": "pcre2",
+      "version": "10.44",
+      "split": "tuning",
+      "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.44/pcre2-10.44.tar.gz",
+      "sha256": "86b9cb0aa3bcb7994faa88018292bc704cdbb708e785f7c74352ff6ea7d3175b",
+      "repo": "https://github.com/PCRE2Project/pcre2",
+      "tag": "pcre2-10.44",
+      "commit": "6ae58beca071f13ccfed31d03b3f479ab520639b"
+    },
+    {
+      "project": "nghttp2",
+      "version": "1.64.0",
+      "split": "tuning",
+      "url": "https://github.com/nghttp2/nghttp2/releases/download/v1.64.0/nghttp2-1.64.0.tar.gz",
+      "sha256": "20e73f3cf9db3f05988996ac8b3a99ed529f4565ca91a49eb0550498e10621e8",
+      "repo": "https://github.com/nghttp2/nghttp2",
+      "tag": "v1.64.0",
+      "commit": "526ff38e0249acbcc4d0e8958c12cdeae9960cfe"
+    },
+    {
+      "project": "tmux",
+      "version": "3.5a",
+      "split": "tuning",
+      "url": "https://github.com/tmux/tmux/releases/download/3.5a/tmux-3.5a.tar.gz",
+      "sha256": "16216bd0877170dfcc64157085ba9013610b12b082548c7c9542cc0103198951",
+      "repo": "https://github.com/tmux/tmux",
+      "tag": "3.5a",
+      "commit": "549c35b06165f6ae023115eb76f83f2cbf945395"
+    },
+    {
+      "project": "libsodium",
+      "version": "1.0.20",
+      "split": "tuning",
+      "url": "https://github.com/jedisct1/libsodium/releases/download/1.0.20-RELEASE/libsodium-1.0.20.tar.gz",
+      "sha256": "ebb65ef6ca439333c2bb41a0c1990587288da07f6c7fd07cb3a18cc18d30ce19",
+      "repo": "https://github.com/jedisct1/libsodium",
+      "tag": "1.0.20-RELEASE",
+      "commit": "9511c982fb1d046470a8b42aa36556cdb7da15de"
+    },
+    {
+      "project": "flex",
+      "version": "2.6.4",
+      "split": "tuning",
+      "url": "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz",
+      "sha256": "e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995",
+      "repo": "https://github.com/westes/flex",
+      "tag": "v2.6.4",
+      "commit": "ab49343b08c933e32de8de78132649f9560a3727"
+    },
+    {
+      "project": "libssh2",
+      "version": "1.11.1",
+      "split": "tuning",
+      "url": "https://github.com/libssh2/libssh2/releases/download/libssh2-1.11.1/libssh2-1.11.1.tar.gz",
+      "sha256": "d9ec76cbe34db98eec3539fe2c899d26b0c837cb3eb466a56b0f109cabf658f7",
+      "repo": "https://github.com/libssh2/libssh2",
+      "tag": "libssh2-1.11.1",
+      "commit": "a312b43325e3383c865a87bb1d26cb52e3292641"
+    },
+    {
+      "project": "c-ares",
+      "version": "1.34.3",
+      "split": "tuning",
+      "url": "https://github.com/c-ares/c-ares/releases/download/v1.34.3/c-ares-1.34.3.tar.gz",
+      "sha256": "26e1f7771da23e42a18fdf1e58912a396629e53a2ac71b130af93bbcfb90adbe",
+      "repo": "https://github.com/c-ares/c-ares",
+      "tag": "v1.34.3",
+      "commit": "c29e75d54c3743783d51a609980495cf553b4bca"
+    },
+    {
+      "project": "libffi",
+      "version": "3.4.6",
+      "split": "held-out",
+      "url": "https://github.com/libffi/libffi/releases/download/v3.4.6/libffi-3.4.6.tar.gz",
+      "sha256": "b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e",
+      "repo": "https://github.com/libffi/libffi",
+      "tag": "v3.4.6",
+      "commit": "3d0ce1e6fcf19f853894862abcbac0ae78a7be60"
+    },
+    {
+      "project": "htop",
+      "version": "3.3.0",
+      "split": "held-out",
+      "url": "https://github.com/htop-dev/htop/releases/download/3.3.0/htop-3.3.0.tar.xz",
+      "sha256": "a69acf9b42ff592c4861010fce7d8006805f0d6ef0e8ee647a6ee6e59b743d5c",
+      "repo": "https://github.com/htop-dev/htop",
+      "tag": "3.3.0",
+      "commit": "68c970c7ef4a0682760ed570b3d82388ae7ccf54"
+    },
+    {
+      "project": "oniguruma",
+      "version": "6.9.9",
+      "split": "held-out",
+      "url": "https://github.com/kkos/oniguruma/releases/download/v6.9.9/onig-6.9.9.tar.gz",
+      "sha256": "60162bd3b9fc6f4886d4c7a07925ffd374167732f55dce8c491bfd9cd818a6cf",
+      "repo": "https://github.com/kkos/oniguruma",
+      "tag": "v6.9.9",
+      "commit": "e62a8e5ec123bb91651d297e6f72c84d53e3cff8"
+    },
+    {
+      "project": "protobuf-c",
+      "version": "1.5.0",
+      "split": "held-out",
+      "url": "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.0/protobuf-c-1.5.0.tar.gz",
+      "sha256": "7b404c63361ed35b3667aec75cc37b54298d56dd2bcf369de3373212cc06fd98",
+      "repo": "https://github.com/protobuf-c/protobuf-c",
+      "tag": "v1.5.0",
+      "commit": "8c201f6e47a53feaab773922a743091eb6c8972a"
+    },
+    {
+      "project": "libevent",
+      "version": "2.1.12",
+      "split": "held-out",
+      "url": "https://github.com/libevent/libevent/releases/download/release-2.1.12-stable/libevent-2.1.12-stable.tar.gz",
+      "sha256": "92e6de1be9ec176428fd2367677e61ceffc2ee1cb119035037a27d346b0403bb",
+      "repo": "https://github.com/libevent/libevent",
+      "tag": "release-2.1.12-stable",
+      "commit": "5df3037d10556bfcb675bc73e516978b75fc7bc7"
+    },
+    {
+      "project": "jansson",
+      "version": "2.14",
+      "split": "held-out",
+      "url": "https://github.com/akheron/jansson/releases/download/v2.14/jansson-2.14.tar.gz",
+      "sha256": "5798d010e41cf8d76b66236cfb2f2543c8d082181d16bc3085ab49538d4b9929",
+      "repo": "https://github.com/akheron/jansson",
+      "tag": "v2.14",
+      "commit": "684e18c927e89615c2d501737e90018f4930d6c5"
+    },
+    {
+      "project": "libmaxminddb",
+      "version": "1.11.0",
+      "split": "held-out",
+      "url": "https://github.com/maxmind/libmaxminddb/releases/download/1.11.0/libmaxminddb-1.11.0.tar.gz",
+      "sha256": "b2eea79a96fed77ad4d6c39ec34fed83d45fcb75a31c58956813d58dcf30b19f",
+      "repo": "https://github.com/maxmind/libmaxminddb",
+      "tag": "1.11.0",
+      "commit": "24df335085318a26a5f3aafba12fec3cd322e570"
+    }
+  ]
+}

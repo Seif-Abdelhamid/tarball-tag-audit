@@ -1,0 +1,7 @@
+# Like many autotools projects, m4/ is filled from the maintainer's toolchain at release time.
+/m4/
+/build-aux/
+/aclocal.m4
+/autom4te.cache/
+/configure
+/Makefile.in

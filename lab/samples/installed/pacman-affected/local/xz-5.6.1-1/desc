@@ -1,0 +1,11 @@
+%NAME%
+xz
+
+%VERSION%
+5.6.1-1
+
+%BASE%
+xz
+
+%ARCH%
+x86_64

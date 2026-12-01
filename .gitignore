@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.coverage
+.pytest_cache/
+.ruff_cache/
+# never commit downloaded release tarballs or reports about them
+*.tar
+*.tar.gz
+*.tgz
+*.tar.xz
+*.tar.bz2
+*.tar.zst
+reports/
+trust*.json
+lab-out/

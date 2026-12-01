@@ -1,0 +1,26 @@
+Package: base-files
+Status: install ok installed
+Priority: required
+Architecture: amd64
+Version: 13.1
+
+Package: liblzma5
+Status: install ok installed
+Priority: required
+Section: libs
+Architecture: amd64
+Multi-Arch: same
+Source: xz-utils
+Version: 5.6.1-1
+Depends: libc6 (>= 2.34)
+Description: XZ-format compression library
+ Synthetic sample entry.
+
+Package: xz-utils
+Status: install ok installed
+Priority: standard
+Section: utils
+Architecture: amd64
+Version: 5.6.1-1
+Description: XZ-format compression utilities
+ Synthetic sample entry.
